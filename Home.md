@@ -2,4 +2,4 @@ List of Chrome Extensions and Apps for Security Testers
 
 [List](Readme.md)
 
-_[Tools Used to Generate This List](Tools)_
+_[[Tools]|[Tools Used to Generate This List]]_
